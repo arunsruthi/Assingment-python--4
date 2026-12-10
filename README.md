@@ -1,3 +1,4 @@
+**Link**-https://colab.research.google.com/drive/1YOMYk_jInSIdQh8tFSg6pAErzO3Pjd2f?usp=sharing
 **1. Data Structures**
 Dictionary of Lists (dict & list): Stores survey columns (S No / S_No, Name, Feedback, Rating) as dictionary keys mapped to lists of values, and appends new records to each list.
 Set (set): Extracts unique words across all feedback entries while eliminating duplicates.
